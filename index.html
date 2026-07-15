@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Recruit</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Segoe UI";
+}
+
+body{
+background:#f5f7fb;
+display:flex;
+height:100vh;
+}
+
+.sidebar{
+
+width:250px;
+background:white;
+border-right:1px solid #eee;
+padding:25px;
+
+}
+
+.logo{
+
+font-size:28px;
+font-weight:bold;
+color:#4f7cff;
+margin-bottom:40px;
+
+}
+
+.menu{
+
+margin-top:20px;
+
+}
+
+.item{
+
+padding:14px;
+margin-bottom:12px;
+border-radius:12px;
+cursor:pointer;
+transition:.2s;
+
+}
+
+.item:hover{
+
+background:#edf2ff;
+
+}
+
+.item.active{
+
+background:#4f7cff;
+color:white;
+
+}
+
+.main{
+
+flex:1;
+display:flex;
+flex-direction:column;
+
+}
+
+.top{
+
+height:70px;
+background:white;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 30px;
+border-bottom:1px solid #eee;
+
+}
+
+.language{
+
+display:flex;
+gap:10px;
+
+}
+
+.language button{
+
+border:none;
+padding:8px 18px;
+border-radius:20px;
+cursor:pointer;
+background:#f3f3f3;
+
+}
+
+.language button:hover{
+
+background:#4f7cff;
+color:white;
+
+}
+
+.content{
+
+padding:35px;
+overflow:auto;
+
+}
+
+.card{
+
+background:white;
+border-radius:18px;
+padding:30px;
+margin-bottom:25px;
+box-shadow:0 6px 18px rgba(0,0,0,.05);
+
+}
+
+.title{
+
+font-size:26px;
+font-weight:bold;
+margin-bottom:20px;
+
+}
+
+.upload{
+
+border:2px dashed #4f7cff;
+padding:40px;
+text-align:center;
+border-radius:15px;
+cursor:pointer;
+color:#666;
+
+}
+
+.upload:hover{
+
+background:#f6f8ff;
+
+}
+
+.button{
+
+margin-top:20px;
+background:#4f7cff;
+color:white;
+border:none;
+padding:14px 28px;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+
+}
+
+.button:hover{
+
+opacity:.9;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+AI Recruit
+</div>
+
+<div class="menu">
+
+<div class="item active">
+🏠 首页
+</div>
+
+<div class="item">
+📄 招聘需求
+</div>
+
+<div class="item">
+📑 简历管理
+</div>
+
+<div class="item">
+🤖 AI分析
+</div>
+
+<div class="item">
+⭐ 人才库
+</div>
+
+<div class="item">
+📊 数据分析
+</div>
+
+<div class="item">
+⚙ 设置
+</div>
+
+</div>
+
+</div>
+
+<div class="main">
+
+<div class="top">
+
+<h2>AI Recruit System</h2>
+
+<div class="language">
+
+<button>中文</button>
+
+<button>English</button>
+
+<button>Tiếng Việt</button>
+
+</div>
+
+</div>
+
+<div class="content">
+
+<div class="card">
+
+<div class="title">
+
+欢迎使用 AI Recruit
+
+</div>
+
+<div class="upload">
+
+<h3>📄 上传候选人简历</h3>
+
+<br>
+
+支持 PDF / Word
+
+<br><br>
+
+<input type="file">
+
+<br>
+
+<button class="button">
+
+开始AI分析
+
+</button>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="title">
+
+岗位需求
+
+</div>
+
+<button class="button">
+
+＋ 新建岗位
+
+</button>
+
+<button class="button">
+
+上传JD
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
